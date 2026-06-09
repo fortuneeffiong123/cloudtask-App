@@ -7,9 +7,9 @@ CloudTask is a cloud-native task management system built with Node.js (Express) 
 A cloud-native task management API built with Node.js, Express, MySQL (Aiven), and AWS S3 for file storage.
 It supports full CRUD operations, task assignment, and secure file uploads with cloud-based storage.
 
-===========================
+=======================
 📌 Features
-==============================
+=======================
 Create, update, delete, and fetch tasks (CRUD)
 Bulk task creation support
 Assign tasks to users (assignee)
